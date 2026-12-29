@@ -7,7 +7,10 @@ authors = [
     { name = "Simon Coelho", email = "coelhosimon@hotmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "bambulabs-api>=2.6.6",
+    "fastmcp>=4.2.12",
+]
 
 [project.scripts]
 bambu-labs-mcp = "bambu_labs_mcp:main"
