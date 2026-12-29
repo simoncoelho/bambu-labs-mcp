@@ -1,6 +1,7 @@
-import uuid
 from bambulabs_api import Printer
+
 from bambu_labs_mcp.models.printer_service import PrinterStatus
+
 
 class PrinterService:
     def __init__(self, 
@@ -29,11 +30,9 @@ class PrinterService:
 
     def start_print(self, file_path: str) -> None:
         """Start a print job with the given file path."""
-        pass
 
     def stop_print(self) -> None:
         """Stop the current print job."""
-        pass
 
     def set_light(self, on: bool) -> None:
         """Turn the printer light on or off."""
